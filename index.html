@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+    
+
+
+<title>BEYOND THE FRAME | Creative Media & Production</title>
+
+<meta name="description" content="BEYOND THE FRAME is a creative media and production studio creating brand films, promotional videos, social media content, reels and cinematic visual stories.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://beyondtheeframe.netlify.app/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="BEYOND THE FRAME | Creative Media & Production">
+<meta property="og:description" content="Where Stories Become Timeless. Creative media, video production and visual storytelling.">
+<meta property="og:url" content="https://beyondtheeframe.netlify.app/">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BEYOND THE FRAME">
+<meta name="twitter:description" content="Creative Media & Production | Where Stories Become Timeless.">
+
+
+</head>
+<body data-page="home">
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Beyond The Frame home">
+        <img src="assets/logo-light.png" alt="Beyond The Frame — Where Stories Become Timeless" class="brand-logo" width="284" height="165" />
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#featured">Best Work</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About Us</a>
+        <a href="#journey">Journey</a>
+        <a href="#reviews">Reviews</a>
+        <a href="archive.html">All Videos <span class="nav-count" id="navTotalCount">53</span></a>
+        <a href="#book" class="nav-cta">Book an Edit</a>
+      </nav>
+
+      <div class="timecode-pill" title="Live SMPTE scroll timecode" aria-hidden="true">
+        <span class="rec-dot"></span>
+        <span id="smpteClock">01:00:00:00</span>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- Clean Hero -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            WHERE STORIES BECOME TIMELESS
+          </p>
+          <h1>
+            Stories Shaped<br />
+            <em>Beyond The Frame</em>
+          </h1>
+          <p class="hero-lead">
+            Narrative short films, Udaipur destination reels, wedding highlights, automotive &amp; retail promos, and high-retention 9:16 vertical cuts—crafted with cinema pacing and color.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="heroPlayBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              Watch Flagship Film
+            </button>
+            <a href="#categories" class="btn btn-ghost">
+              Explore Categories
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+
+          <dl class="hero-stats" aria-label="Portfolio statistics">
+            <div>
+              <dt>Total Cuts</dt>
+              <dd id="statTotal">53</dd>
+            </div>
+            <div>
+              <dt>Cinema 16:9</dt>
+              <dd id="statLandscape">23</dd>
+            </div>
+            <div>
+              <dt>Vertical 9:16</dt>
+              <dd id="statPortrait">30</dd>
+            </div>
+            <div>
+              <dt>Categories</dt>
+              <dd id="statCollections">5</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Flagship Preview Monitor -->
+        <div class="hero-stage" aria-label="Featured screening preview">
+          <div class="stage-monitor" id="heroMonitor">
+            <img id="heroThumb" src="" alt="" loading="eager" decoding="async" />
+            <div class="stage-scrim"></div>
+            <div class="stage-top-bar">
+              <span class="pill pill-accent" id="heroBadge">Flagship Short Film</span>
+              <span class="mono-tag" id="heroMetaTag">16:9 · HD</span>
+            </div>
+            <button type="button" class="stage-play-trigger" id="heroMonitorPlay" aria-label="Play featured video in screening room">
+              <span class="play-ring">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+            </button>
+            <div class="stage-caption">
+              <p class="stage-cat" id="heroCategory">Wedding &amp; Celebrations</p>
+              <h2 id="heroTitle">Short Film — Final Master</h2>
+              <p class="stage-sub" id="heroSubtitle">Final narrative short film master built around emotional pacing and clean dialogue.</p>
+            </div>
+          </div>
+
+          <div class="hero-deck-tabs" id="heroDeckTabs" role="tablist" aria-label="Switch hero preview film">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 Best Selected Works -->
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>CURATED SHOWCASE · 6 BEST CUTS</p>
+            <h2>Selected Works</h2>
+          </div>
+          <p class="section-desc">
+            Six signature edits on the main reel—browse every remaining cut organized by category on the archive page.
+          </p>
+        </div>
+
+        <div class="best-grid" id="featuredGrid">
+          <!-- Populated with 6 best videos by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Browse by Category (Opens Separate Archive Page) -->
+    <section class="section section-categories" id="categories">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>EXPLORE FULL ARCHIVE</p>
+            <h2>Browse by Category</h2>
+          </div>
+          <a href="archive.html?category=All" class="btn btn-sm btn-ghost">
+            View All 53 Videos &rarr;
+          </a>
+        </div>
+
+        <div class="category-cards-grid" id="categoryCards">
+          <!-- Populated by app.js: links to archive.html?category=... -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us -->
+    <section class="section section-about" id="about">
+      <div class="container about-grid">
+        <div class="about-brand-panel">
+          <div class="about-logo-stage">
+            <img src="assets/logo-light.png" alt="Beyond The Frame — Where Stories Become Timeless" class="about-logo-img" width="284" height="165" />
+          </div>
+          <p class="about-motto">Where Stories Become Timeless</p>
+          <dl class="about-specs">
+            <div>
+              <dt>Curated Reel</dt>
+              <dd>53 Productions</dd>
+            </div>
+            <div>
+              <dt>Formats</dt>
+              <dd>21:9 · 16:9 · 9:16</dd>
+            </div>
+            <div>
+              <dt>Specialties</dt>
+              <dd>Films, Weddings &amp; Brands</dd>
+            </div>
+            <div>
+              <dt>Core Focus</dt>
+              <dd>Story, Color &amp; Sound</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="about-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>ABOUT US</p>
+          <h2>Editing That Feels Like <em>Memory,</em> Not Just Montage</h2>
+          <p class="about-lead">
+            <strong>Beyond The Frame</strong> is an independent video editing and post-production studio dedicated to turning raw footage into enduring cinema. From narrative short films and destination pre-weddings to automotive reels and retail campaigns, every cut is shaped around emotion and rhythm.
+          </p>
+          <p class="about-body">
+            We collaborate with cinematography teams, wedding studios, and brands looking for bespoke storytelling rather than generic template edits. Every timeline balances visual atmosphere, calibrated skin tones, and clean audio storytelling.
+          </p>
+
+          <div class="about-pillars">
+            <article class="pillar-item">
+              <span class="pillar-tag">01 · Emotion First</span>
+              <h3>Story-Led Assembly</h3>
+              <p>Narrative arcs paced around genuine glances, dialogue, and natural breath between scenes.</p>
+            </article>
+            <article class="pillar-item">
+              <span class="pillar-tag">02 · Visual Craft</span>
+              <h3>Filmic Color Grade</h3>
+              <p>Balanced contrast and warm tungsten tones tuned for both wide cinema screens and mobile OLEDs.</p>
+            </article>
+            <article class="pillar-item">
+              <span class="pillar-tag">03 · Multi-Format</span>
+              <h3>Native Aspect Cuts</h3>
+              <p>Purpose-framed edits across 21:9 scope, 16:9 cinema, and 9:16 social reels.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Journey -->
+    <section class="section section-journey" id="journey">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>OUR JOURNEY</p>
+            <h2>Four Chapters Behind Every Cut</h2>
+          </div>
+          <p class="section-desc">
+            How Beyond The Frame evolved from narrative short films into full-spectrum wedding, destination, and commercial post-production.
+          </p>
+        </div>
+
+        <div class="journey-timeline">
+          <article class="journey-step">
+            <div class="journey-marker">
+              <span class="journey-chapter">CHAPTER 01</span>
+              <strong>Short Films</strong>
+            </div>
+            <div class="journey-card">
+              <div class="journey-card-head">
+                <h3>Narrative Structure &amp; Emotional Pacing</h3>
+                <span class="mono-tag">16:9 Cinema · Master Cut</span>
+              </div>
+              <p>
+                Built our foundation in narrative short-form storytelling—focusing on dialogue clarity, music beds, and scene transitions that earn every emotional beat.
+              </p>
+              <button type="button" class="btn btn-sm btn-ghost journey-play-btn" data-play-id="1-QGLOGwQozFWnt0vyuGXiM4yFbWDXsY7">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                Screen Cut: Short Film — Final Master
+              </button>
+            </div>
+          </article>
+
+          <article class="journey-step">
+            <div class="journey-marker">
+              <span class="journey-chapter">CHAPTER 02</span>
+              <strong>Weddings</strong>
+            </div>
+            <div class="journey-card">
+              <div class="journey-card-head">
+                <h3>Ceremonies, Highlights &amp; Family Celebrations</h3>
+                <span class="mono-tag">13 Celebration Cuts</span>
+              </div>
+              <p>
+                Expanded into multi-day weddings, Haldi, Sangeet, Engagement, and Baby Shower highlights—combining vibrant cultural energy with timeless family portraits.
+              </p>
+              <button type="button" class="btn btn-sm btn-ghost journey-play-btn" data-play-id="1OzHaOYSc9qxHjtnddZ2XTelL0mo9QSCg">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                Screen Cut: Saurabh — Wedding Highlight
+              </button>
+            </div>
+          </article>
+
+          <article class="journey-step">
+            <div class="journey-marker">
+              <span class="journey-chapter">CHAPTER 03</span>
+              <strong>Destinations</strong>
+            </div>
+            <div class="journey-card">
+              <div class="journey-card-head">
+                <h3>Royal Architecture &amp; Couple Cinema</h3>
+                <span class="mono-tag">Udaipur · Travel</span>
+              </div>
+              <p>
+                Brought architectural scale and monochrome-to-warm grading into destination demo reels and couple stories designed for theatrical playback.
+              </p>
+              <button type="button" class="btn btn-sm btn-ghost journey-play-btn" data-play-id="1B_qy11WZcjguSTpRRWFC5H3BXD-zoQnm">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                Screen Cut: Udaipur — Destination Demo Reel
+              </button>
+            </div>
+          </article>
+
+          <article class="journey-step">
+            <div class="journey-marker">
+              <span class="journey-chapter">CHAPTER 04</span>
+              <strong>Brand &amp; 9:16</strong>
+            </div>
+            <div class="journey-card">
+              <div class="journey-card-head">
+                <h3>Automotive, Retail &amp; Vertical Reels</h3>
+                <span class="mono-tag">Commercial · 30 Vertical Cuts</span>
+              </div>
+              <p>
+                Mastered fast-hook 9:16 social edits for automotive launches, retail shops, festivals, and creator reels without sacrificing clean cinema polish.
+              </p>
+              <button type="button" class="btn btn-sm btn-ghost journey-play-btn" data-play-id="1gOCSC12vMiVVajNSRd3tWCHVHLbiFV-B">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                Screen Cut: Kia Automotive Showcase
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Reviews Carousel -->
+    <section class="section section-reviews" id="reviews" aria-roledescription="carousel" aria-label="Client Reviews">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>CLIENT REVIEWS</p>
+            <h2>Words From Couples, Studios &amp; Brands</h2>
+          </div>
+          <div class="reviews-controls">
+            <button type="button" class="carousel-arrow" id="reviewsPrevBtn" aria-label="Previous client reviews">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="carousel-arrow" id="reviewsNextBtn" aria-label="Next client reviews">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="reviews-viewport" id="reviewsViewport">
+          <div class="reviews-track" id="reviewsTrack">
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <span class="mono-tag">Wedding Highlight</span>
+              </div>
+              <blockquote class="review-quote">
+                &ldquo;They turned hours of candid ceremony clips into a highlight that still gives our entire family goosebumps. Every transition felt effortless and deeply personal.&rdquo;
+              </blockquote>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">VR</span>
+                <div>
+                  <strong>Vinay &amp; Rajvi</strong>
+                  <span>21:9 Celebration Highlight</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <span class="mono-tag">Destination Reel</span>
+              </div>
+              <blockquote class="review-quote">
+                &ldquo;The Udaipur demo reel blew us away—the shift from crisp monochrome architecture to warm golden tones elevated our raw footage to cinema quality.&rdquo;
+              </blockquote>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">UD</span>
+                <div>
+                  <strong>Aarav Visuals Studio</strong>
+                  <span>Udaipur Pre-Wedding &amp; Travel</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <span class="mono-tag">Commercial 9:16</span>
+              </div>
+              <blockquote class="review-quote">
+                &ldquo;Sharp pacing in the first two seconds, crisp sound design, and luxury-grade color on our Kia automotive showcase. Engagement jumped immediately.&rdquo;
+              </blockquote>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">KA</span>
+                <div>
+                  <strong>Rohan Mehta</strong>
+                  <span>Automotive &amp; Brand Campaign</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <span class="mono-tag">Family Film</span>
+              </div>
+              <blockquote class="review-quote">
+                &ldquo;Our baby shower highlight captured every laugh and blessing with natural skin tones and gentle pacing. Delivered on schedule without a single revision headache.&rdquo;
+              </blockquote>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">DA</span>
+                <div>
+                  <strong>Divya &amp; Ankit</strong>
+                  <span>Baby Shower Celebration</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <span class="mono-tag">Short Film</span>
+              </div>
+              <blockquote class="review-quote">
+                &ldquo;Rarely do you find an editor who treats dialogue, silence, and music stems with this much restraint. Our final short film master feels truly timeless.&rdquo;
+              </blockquote>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">SF</span>
+                <div>
+                  <strong>Karanveer Production House</strong>
+                  <span>Narrative Short Film Partner</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <span class="mono-tag">Reels Retainer</span>
+              </div>
+              <blockquote class="review-quote">
+                &ldquo;From Sangeet &amp; Haldi reels to our retail shop promos, every 9:16 delivery lands crisp, rhythmic, and ready to post right out of Drive.&rdquo;
+              </blockquote>
+              <div class="review-author">
+                <span class="review-avatar" aria-hidden="true">MN</span>
+                <div>
+                  <strong>Manthan &amp; Niyati</strong>
+                  <span>Haldi &amp; Vertical Reels Series</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="reviews-dots" id="reviewsDots" role="tablist" aria-label="Choose review slide">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Project Inquiry -->
+    <section class="section section-book" id="book">
+      <div class="container book-grid">
+        <div class="book-info">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>COMMISSION AN EDIT</p>
+          <h2>Bring Your Footage <em>Beyond The Frame</em></h2>
+          <p>
+            Available for wedding production houses, destination filmmakers, automotive &amp; retail brands, and creator retainers. Share your project details below.
+          </p>
+          <ul class="book-highlights">
+            <li><span>Email</span><strong><a href="mailto:creative.beyondtheframe@gmail.com">creative.beyondtheframe@gmail.com</a></strong></li>
+            <li><span>Contact</span><strong><a href="tel:7862887757">+91 78628 87757</a></strong></li>
+            <li><span>Turnaround</span><strong>48–72 hrs for Reels · 7–14 days for Short Films</strong></li>
+            <li><span>Deliverables</span><strong>ProRes / H.264 Masters · 21:9, 16:9 &amp; 9:16</strong></li>
+            <li><span>Pipeline</span><strong>Premiere Pro · DaVinci Resolve · After Effects</strong></li>
+          </ul>
+
+          <div class="social-links" aria-label="Beyond The Frame social channels">
+            <a href="https://www.instagram.com/beyondtheeframe" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              Instagram
+            </a>
+            <a href="https://www.youtube.com/@BeyondTheFrame26k" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+              YouTube
+            </a>
+            <a href="https://www.linkedin.com/company/145553994/" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <form class="book-form" id="bookingForm">
+          <div class="form-row">
+            <label>
+              <span>Your Name / Studio</span>
+              <input type="text" name="name" required placeholder="e.g. Aarav Studios" />
+            </label>
+            <label>
+              <span>Email or Contact</span>
+              <input type="email" name="email" required placeholder="you@studio.com" />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              <span>Project Category</span>
+              <select name="category">
+                <option>Wedding &amp; Celebrations Highlight</option>
+                <option>Pre-Wedding &amp; Travel Film</option>
+                <option>Commercial &amp; Brand Promo</option>
+                <option>Vertical Reels Pack (9:16)</option>
+                <option>Short Film / Narrative Edit</option>
+              </select>
+            </label>
+            <label>
+              <span>Target Delivery Aspect</span>
+              <select name="aspect">
+                <option>Multi-Format (16:9 + 9:16 Reels)</option>
+                <option>Widescreen Cinema (16:9 / 21:9)</option>
+                <option>Vertical Social (9:16)</option>
+              </select>
+            </label>
+          </div>
+
+          <label>
+            <span>Reference Cut &amp; Project Notes</span>
+            <textarea name="notes" rows="4" required placeholder="Mention any reference video (e.g. Udaipur Demo Reel, Short Film Final, Kia Car Reel) and your timeline..."></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Prepare &amp; Copy Project Brief</button>
+            <button type="button" class="btn btn-ghost" id="sendEmailBtn">Send via Email</button>
+            <span class="form-feedback" id="formFeedback" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cinema Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta-band">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>WHERE STORIES BECOME TIMELESS</p>
+          <h2>Have raw footage waiting for its final cut?</h2>
+        </div>
+        <div class="footer-cta-actions">
+          <a href="#book" class="btn btn-primary">Start a Project Brief</a>
+          <a href="archive.html?category=All" class="btn btn-ghost">Browse All 53 Videos</a>
+        </div>
+      </div>
+
+      <div class="footer-main-grid">
+        <div class="footer-brand-col">
+          <a href="#top" class="footer-logo-link" aria-label="Beyond The Frame home">
+            <img src="assets/logo-light.png" alt="Beyond The Frame — Where Stories Become Timeless" class="footer-logo" width="284" height="165" />
+          </a>
+          <p class="footer-bio">
+            Independent video editing and post-production studio crafting short films, wedding highlights, destination reels, commercial promos, and vertical social stories.
+          </p>
+          <div class="footer-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Available for Worldwide Post-Production</span>
+          </div>
+          <div class="footer-contact-lines">
+            <a href="mailto:creative.beyondtheframe@gmail.com">creative.beyondtheframe@gmail.com</a>
+            <a href="tel:7862887757">+91 78628 87757</a>
+          </div>
+          <div class="social-links" aria-label="Footer social links">
+            <a href="https://www.instagram.com/beyondtheeframe" target="_blank" rel="noopener noreferrer" class="social-pill social-pill-sm" aria-label="Instagram @beyondtheeframe">Instagram</a>
+            <a href="https://www.youtube.com/@BeyondTheFrame26k" target="_blank" rel="noopener noreferrer" class="social-pill social-pill-sm" aria-label="YouTube @BeyondTheFrame26k">YouTube</a>
+            <a href="https://www.linkedin.com/company/145553994/" target="_blank" rel="noopener noreferrer" class="social-pill social-pill-sm" aria-label="LinkedIn Beyond The Frame">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="#top">Home Showreel</a></li>
+            <li><a href="#featured">6 Best Works</a></li>
+            <li><a href="#categories">Browse Categories</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#journey">Our Journey</a></li>
+            <li><a href="#reviews">Client Reviews</a></li>
+            <li><a href="#book">Book an Edit</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="archive.html?category=All">All Productions (53)</a></li>
+            <li><a href="archive.html?category=Wedding+%26+Celebrations">Wedding &amp; Celebrations (13)</a></li>
+            <li><a href="archive.html?category=Vertical+Reels">Vertical Reels (20)</a></li>
+            <li><a href="archive.html?category=Cinema+%26+Highlights">Cinema &amp; Highlights (13)</a></li>
+            <li><a href="archive.html?category=Commercial+%26+Brand">Commercial &amp; Brand (5)</a></li>
+            <li><a href="archive.html?category=Pre-Wedding+%26+Travel">Pre-Wedding &amp; Travel (2)</a></li>
+            <li><a href="https://drive.google.com/drive/folders/17q6vWPiZYHQjut6-li2FGl10dNv7IufS?usp=drive_link" target="_blank" rel="noopener noreferrer">Source Drive Folder &nearr;</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Beyond The Frame. Where Stories Become Timeless.</p>
+        <div class="footer-bottom-meta">
+          <a href="#top" class="back-top-link">Back to Top &uarr;</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Screening Room Dialog -->
+  <dialog id="screeningDialog" class="screening-dialog" closedby="any" aria-labelledby="modalTitle">
+    <div class="dialog-shell">
+      <header class="dialog-header">
+        <div class="dialog-title-group">
+          <span class="mono-tag" id="modalIndex">#001 / 53</span>
+          <h2 id="modalTitle">Loading film...</h2>
+          <p class="dialog-sub" id="modalFilename"></p>
+        </div>
+        <div class="dialog-actions">
+          <a id="modalDriveLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">
+            Open in Drive
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+          <button type="button" class="icon-close" id="closeDialogBtn" aria-label="Close screening room">&times;</button>
+        </div>
+      </header>
+
+      <div class="dialog-stage-wrap">
+        <div class="dialog-stage" id="dialogStage" data-orientation="landscape">
+          <div class="iframe-loader" id="iframeLoader">
+            <span class="spinner" aria-hidden="true"></span>
+            <span>Buffering screening stream...</span>
+          </div>
+          <iframe
+            id="screeningIframe"
+            title="Video screening player"
+            allow="autoplay; fullscreen; picture-in-picture"
+            allowfullscreen
+            referrerpolicy="no-referrer"
+          ></iframe>
+        </div>
+      </div>
+
+      <footer class="dialog-footer">
+        <div class="modal-meta" id="modalMeta"></div>
+        <div class="modal-nav">
+          <button type="button" class="btn btn-sm btn-ghost" id="prevVideoBtn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+            Previous
+          </button>
+          <button type="button" class="btn btn-sm btn-ghost" id="nextVideoBtn">
+            Next
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+      </footer>
+    </div>
+  </dialog>
+
+  <script src="data/videos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
